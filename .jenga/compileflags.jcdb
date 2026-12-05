@@ -1,0 +1,6 @@
+# jcdb/1  Jenga Compilation DataBase
+compiler	C:/Users/Francis ZOBO/AppData/Local/Programs/NKCode/tools/compilers/llvm-mingw/bin/x86_64-w64-mingw32-clang++.exe
+msvc	0
+project	modele
+dir	C:\Users\Francis ZOBO\Desktop\Projet_gap\modele
+std	c++17
