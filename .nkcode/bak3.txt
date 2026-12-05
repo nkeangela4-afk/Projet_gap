@@ -1,0 +1,9 @@
+## Semaine 1
+- Ce que j'ai fait (avec mes commits) :
+j'ai construit jenga,j'ai envoye les fichiers 
+- Ce qui m'a résisté :
+les erreurs du code qui verifie ma logique 
+- Ce que j'ai mesuré :
+rien je ne comprends meme pas cette ph
+- Ce que je fais ensuite :
+je depose mes commits 
