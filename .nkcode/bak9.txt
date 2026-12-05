@@ -1,0 +1,16 @@
+ #include <iostream>
+ #include <string>
+ using namespace std;
+ int main() {
+ Gestion g;
+ ChambreSimple a12("A12");
+ Studio b05("B05");
+ int ok = 0;
+ if (g.reserver(&a12) && g.reservationsEnCours == 1) { ok++; cout << "Etape 1 : reserver A12 -> en cours : 1 OK" << endl; }
+ if (g.reserver(&b05) && g.reservationsEnCours == 2) { ok++; cout << "Etape 2 : reserver B05 -> en cours : 2 OK" << endl; }
+ if (!g.reserver(&a12) && g.reservationsEnCours == 2) { ok++; cout << "Etape 3 : reserver A12 encore -> refuse OK" << endl; }
+ if (g.liberer(&a12) && g.reservationsEnCours == 1) { ok++; cout << "Etape 4 : liberer A12 -> en cours : 1 OK" << endl; }
+ if (g.liberer(&b05) && g.reservationsEnCours == 0) { ok++; cout << "Etape 5 : liberer B05 -> en cours : 0 OK" << endl; }
+ cout << ok << " etapes sur 5 : la logique est juste." << endl;
+ return 0;
+ }

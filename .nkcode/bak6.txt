@@ -13,5 +13,5 @@ with project("modele"):
     files(["src/**.cpp", "include/**.hpp"])
 class chambre { /* ce que toutes les chambres ont en commun */ };
 class Lit   : public chambre { /* ... */ };
-class fenetre : public chambre { /* ... */ };
+class numero : public chambre { /* ... */ };
 class ampoule  : public chambre { /* ... */ };
