@@ -11,3 +11,7 @@ with project("modele"):
     cppdialect("C++17")
     location(".")
     files(["src/**.cpp", "include/**.hpp"])
+class chambre { /* ce que toutes les chambres ont en commun */ };
+class Lit   : public chambre { /* ... */ };
+class fenetre : public chambre { /* ... */ };
+class ampoule  : public chambre { /* ... */ };
