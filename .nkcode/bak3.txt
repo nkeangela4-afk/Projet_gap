@@ -4,6 +4,15 @@ j'ai construit jenga,j'ai envoye les fichiers
 - Ce qui m'a résisté :
 les erreurs du code qui verifie ma logique 
 - Ce que j'ai mesuré :
-rien je ne comprends meme pas cette ph
+rien je ne comprends meme pas cette phrase
 - Ce que je fais ensuite :
 je depose mes commits 
+## semaine 2
+-ce que j'ai fait 
+j'ai implementer les temps reels du modele 
+-ce qui m'a resiste
+le code pour les chambres c'etait trop dur il y'avait les erreurs partout
+-ce que j'ai mesure 
+pour l'instant j'ai pas encore fait de mesur
+-ce que je fais ensuite
+j'ai essayer de corriger mes erreurs
