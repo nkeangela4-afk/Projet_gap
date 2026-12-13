@@ -1,0 +1,38 @@
+#include "../include/chambre.hpp"
+#include <string>
+
+ Chambre::Chambre(int numero, const std::string& locataire, double loyer)
+    : numero(numero),
+      locataire(locataire),
+      loyer(loyer),
+      consommationEau(0),
+      consommationElectricite(0) {}
+
+int Chambre::getNumero() const {
+    return numero;
+}
+
+std::string Chambre::getLocataire() const {
+    return locataire;
+}
+
+double Chambre::getLoyer() const {
+    return loyer;
+}
+
+double Chambre::getConsommationEau() const {
+    return consommationEau;
+}
+
+double Chambre::getConsommationElectricite() const {
+    return consommationElectricite;
+}
+
+bool Chambre::enregistrerConsommations(double eau, double electricite) {
+    if (eau < 0 || electricite < 0)
+        return false;
+
+    consommationEau = eau;
+    consommationElectricite = electricite;
+    return true;
+}

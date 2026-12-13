@@ -1,5 +1,5 @@
 nksession/2
-active 3
+active 11
 ui 0 1
 F 0 0 0 1 0 C:/Users/Francis ZOBO/Desktop/Projet_gap/EQUIPE - copie.md
 F 3 27 0 0 0 C:/Users/Francis ZOBO/Desktop/Projet_gap/EQUIPE.md
@@ -7,7 +7,9 @@ F 15 7 0 0 0 C:/Users/Francis ZOBO/Desktop/Projet_gap/docs/FICHE.md
 F 6 42 0 0 0 C:/Users/Francis ZOBO/Desktop/Projet_gap/journal/26Q120.md
 F 81 0 0 1 0 C:/Users/Francis ZOBO/Desktop/Projet_gap/.gitignore
 F 0 0 0 1 0 C:/Users/Francis ZOBO/Desktop/Projet_gap/Projet_gap/.gitignore
-F 15 12 0 1 0 C:/Users/Francis ZOBO/Desktop/Projet_gap/modele/modele.jenga
+F 9 19 0 1 0 C:/Users/Francis ZOBO/Desktop/Projet_gap/modele/modele.jenga
 F 0 0 0 0 0 C:/Users/Francis ZOBO/Desktop/Projet_gap/README.md
 F 29 23 0 1 0 C:/Users/Francis ZOBO/Desktop/Projet_gap/Projet_gap.jenga
 F 14 10 0 1 0 C:/Users/Francis ZOBO/Desktop/Projet_gap/tests/src/main.cpp
+F 5 0 0 0 0 C:/Users/Francis ZOBO/Desktop/Projet_gap/modele/include/chambre.hpp
+F 3 58 0 1 0 C:/Users/Francis ZOBO/Desktop/Projet_gap/modele/src/chambre.cpp
