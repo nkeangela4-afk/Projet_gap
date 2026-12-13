@@ -13,6 +13,6 @@ j'ai implementer les temps reels du modele
 -ce qui m'a resiste
 le code pour les chambres c'etait trop dur il y'avait les erreurs partout
 -ce que j'ai mesure 
-pour l'instant j'ai pas encore fait de mesur
+pour l'instant j'ai pas encore fait de mesure
 -ce que je fais ensuite
 j'ai essayer de corriger mes erreurs

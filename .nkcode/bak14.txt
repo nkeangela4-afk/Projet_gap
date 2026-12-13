@@ -1,0 +1,12 @@
+#ifndef CHAMBRESIMPLE_HPP
+#define CHAMBRESIMPLE_HPP
+
+#include "chambre.hpp"
+
+class ChambreSimple : public Chambre {
+public:
+    ChambreSimple(const std::string& numero)
+        : Chambre(numero) {}
+};
+
+#endif

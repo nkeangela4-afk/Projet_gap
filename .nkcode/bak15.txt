@@ -1,0 +1,12 @@
+#ifndef STUDIO_HPP
+#define STUDIO_HPP
+
+#include "chambre.hpp"
+
+class Studio : public Chambre {
+public:
+    Studio(const std::string& numero)
+        : Chambre(numero) {}
+};
+
+#endif
