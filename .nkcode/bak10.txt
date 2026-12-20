@@ -1,27 +1,27 @@
+ 
+ #ifndef CHAMBRE_HPP
+ #define CHAMBRE_HPP
 
-#ifndef CHAMBRE_HPP
-#define CHAMBRE_HPP
+ #include <string>
 
-#include <string>
+ class chambre{
+ private:
+     int numero;
+     std::string locataire;
+     double loyer;
+     double consommationEau;
+     double consommationElectricite;
+ public:
+     chambre(int numero, const std::string& locataire, double loyer);
 
-class Chambre {
-private:
-    int numero;
-    std::string locataire;
-    double loyer;
-    double consommationEau;
-    double consommationElectricite;
+     int getNumero() const;
+     std::string getLocataire() const;
+     double getLoyer() const;
+     double getConsommationEau() const;
+     double getConsommationElectricite() const;
 
-public:
-    Chambre(int numero, const std::string& locataire, double loyer);
+void enregistrerConsommations(double eau,double electricite);
 
-    int getNumero() const;
-   std::string getLocataire() const;
-    double getLoyer() const;
-    double getConsommationEau() const;
-    double getConsommationElectricite() const;
+ };
 
-    bool enregistrerConsommations(double eau, double electricite);
-};
-
-#endif
+ #endif

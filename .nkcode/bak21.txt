@@ -1,0 +1,34 @@
+#include "../include/gestion.hpp"
+
+Gestion::Gestion() {
+    reservationsEnCours = 0;
+}
+
+bool Gestion::reserver(chambre* chambre) {
+    if (chambre == nullptr) {
+        return false;
+    }
+
+    for (auto it =reservations.begin();
+          it !=reservations.end ();++it) {
+        if (*it == chambre) {
+            return false;
+        }
+    }
+
+    reservations.push_back(chambre);
+    reservationsEnCours++;
+    return true;
+}
+
+bool Gestion::liberer(chambre* chambre) {
+    for (auto it = reservations.begin(); it != reservations.end(); ++it) {
+        if (*it == chambre) {
+            reservations.erase(it);
+            reservationsEnCours--;
+            return true;
+        }
+    }
+
+    return false;
+}

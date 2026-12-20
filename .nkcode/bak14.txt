@@ -1,12 +1,11 @@
-#ifndef CHAMBRESIMPLE_HPP
-#define CHAMBRESIMPLE_HPP
+#ifndef STUDIO_HPP
+#define STUDIO_HPP
 
 #include "chambre.hpp"
 
-class ChambreSimple : public Chambre {
+class tudio : public chambre {
 public:
-    ChambreSimple(const std::string& numero)
-        : Chambre(numero) {}
+    studio(int numero, const std::string& locataire,double loyer);  
 };
 
 #endif

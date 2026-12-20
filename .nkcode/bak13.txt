@@ -1,32 +1,11 @@
-#ifndef GESTION_HPP
-#define GESTION_HPP
+#ifndef CHAMBRESIMPLE_HPP
+#define CHAMBRESIMPLE_HPP
 
-#include "chambreSimple.hpp"
-#include "studio.hpp"
+#include "chambre.hpp"
 
-class Gestion {
+class ChambreSimple : public Chambre {
 public:
-    int reservationsEnCours = 0;
-
-    bool reserver(Chambre* chambre) {
-        if (chambre == nullptr || chambre->estOccupee()) {
-            return false;
-        }
-
-        chambre->reserver();
-        reservationsEnCours++;
-        return true;
-    }
-
-    bool liberer(Chambre* chambre) {
-        if (chambre == nullptr || !chambre->estOccupee()) {
-            return false;
-        }
-
-        chambre->liberer();
-        reservationsEnCours--;
-        return true;
-    }
+         ChambreSimple(int numero): Chambre(numero, "" , 0.0) {}
 };
 
 #endif

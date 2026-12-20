@@ -5,8 +5,7 @@
 
 class Studio : public Chambre {
 public:
-    Studio(const std::string& numero)
-        : Chambre(numero) {}
+    Studio(int numero) : Chambre(numero, "" ,0.0){} 
 };
 
 #endif
