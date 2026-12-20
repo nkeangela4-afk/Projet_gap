@@ -1,11 +1,27 @@
-#ifndef STUDIO_HPP
-#define STUDIO_HPP
-
-#include "chambre.hpp"
-
-class Studio : public Chambre {
-public:
-    Studio(int numero) : Chambre(numero, "" ,0.0){} 
-};
-
-#endif
+## Semaine 1
+- Ce que j'ai fait (avec mes commits) :
+j'ai construit jenga,j'ai envoye les fichiers 
+- Ce qui m'a résisté :
+les erreurs du code qui verifie ma logique 
+- Ce que j'ai mesuré :
+rien je ne comprends meme pas cette phrase
+- Ce que je fais ensuite :
+je depose mes commits 
+## semaine 2
+-ce que j'ai fait 
+j'ai implementer les temps reels du modele 
+-ce qui m'a resiste
+le code pour les chambres c'etait trop dur il y'avait les erreurs partout
+-ce que j'ai mesure 
+pour l'instant j'ai pas encore fait de mesure
+-ce que je fais ensuite
+j'ai essayer de corriger mes erreurs
+## semaine 3
+-ce que j'ai fait
+j'ai fais les verifications de ma logique
+-ce qi m'a resist
+le code et sa complexite
+-ce que j'ai mesure 
+le temps d'ouverture de l'application
+-ce que je fais ensuite 
+continuer le jalon de la semaine 2
