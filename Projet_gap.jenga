@@ -27,3 +27,5 @@ with workspace("Projet_gap"):
     # Project: modele (fichier .jenga separe, inclus)
     with include("modele/modele.jenga"):
         pass
+    with include("tests/tests.jenga"):
+        pass

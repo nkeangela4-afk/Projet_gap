@@ -79,7 +79,9 @@
 
      g.reserver(&a12);
      g.reserver(&b05);
-
+bool deuxieme = g.reserver(&a12);
+cout <<"2eme reservation de a12 :"
+  << deuxieme << endl;
      cout << "Reservations en cours : "
           << g.reservationsEnCours() << endl;
 

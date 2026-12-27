@@ -4,3 +4,6 @@ msvc	0
 project	modele
 dir	C:\Users\Francis ZOBO\Desktop\Projet_gap\modele
 std	c++17
+project	tests
+dir	C:\Users\Francis ZOBO\Desktop\Projet_gap\tests
+std	c++17

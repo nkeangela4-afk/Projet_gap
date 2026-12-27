@@ -1,7 +1,7 @@
  #include <string>
  #include "../include/chambre.hpp"
 
- chambre::Chambre(int numero, const std::string& locataire, double loyer) {
+ chambre::chambre(int numero, const std::string& locataire, double loyer) {
      this->numero = numero;
      this->locataire = locataire;
      this->loyer = loyer;
