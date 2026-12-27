@@ -2,6 +2,7 @@
  #include <iostream>
  #include <string>
  #include <vector>
+  #include <fstream>
  using namespace std;
 
  class Chambre {
@@ -70,8 +71,21 @@
      int reservationsEnCours() {
          return reservations.size();
      }
- };
 
+bool sauvegarder(string nomFichier) {
+    ofstream f(nomFichier);
+    if (!f) return false;
+    for (auto c : reservations) f << c->numero << "\n";
+    return true;
+}
+vector<string> charger(string nomFichier) {
+    vector<string> nums;
+    ifstream f(nomFichier);
+    string n;
+    while (f >> n) nums.push_back(n);
+    return nums;
+}
+};
  int main() {
      Gestion g;
      ChambreSimple a12("A12");
@@ -97,6 +111,13 @@ cout <<"2eme reservation de a12 :"
 
      cout << "Reservations restantes : "
           << g.reservationsEnCours() << endl;
+bool okSauvegarde = g.sauvegarder("reservations.txt");
+cout << "Sauvegarde : " << okSauvegarde << endl;
 
+vector<string> relus = g.charger("reservations.txt");
+cout << "Reservations relues : " << relus.size() << endl;
+for (string numero : relus) {
+    cout << "Chambre relue : " << numero << endl;
+}
      return 0;
  }

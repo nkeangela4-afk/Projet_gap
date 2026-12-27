@@ -3,9 +3,9 @@
 
 #include "chambre.hpp"
 
-class ChambreSimple : public Chambre {
+class ChambreSimple : public chambre {
 public:
-         ChambreSimple(int numero): Chambre(numero, "" , 0.0) {}
+         ChambreSimple(int numero): chambre(numero, "" , 0.0) {}
 };
 
 #endif
