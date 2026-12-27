@@ -2,7 +2,7 @@
 #define GESTION_HPP
 
 #include "chambre.hpp"
-#include <vector>
+#include <vector>v
 
 class Gestion {
 private:
@@ -12,7 +12,7 @@ public:
      
      Gestion();
      bool reserver(chambre*chambre);
-     bool liberer(chambre*chambre)
+     bool liberer(chambre*chambre);
 };
 
 #endif

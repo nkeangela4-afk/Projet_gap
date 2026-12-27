@@ -1,5 +1,5 @@
 nksession/2
-active 15
+active 21
 ui 0 1
 F 0 0 0 0 0 C:/Users/Francis ZOBO/Desktop/Projet_gap/EQUIPE - copie.md
 F 3 27 0 0 0 C:/Users/Francis ZOBO/Desktop/Projet_gap/EQUIPE.md
@@ -16,13 +16,13 @@ F 0 0 0 0 0 C:/Users/Francis ZOBO/Desktop/Projet_gap/.jenga/compileflags.jcdb
 F 4 17 0 0 0 C:/Users/Francis ZOBO/Desktop/Projet_gap/modele/include/gestion.hpp
 F 10 6 0 1 0 C:/Users/Francis ZOBO/Desktop/Projet_gap/modele/include/chambreSimple.hpp
 F 10 6 0 0 0 C:/Users/Francis ZOBO/Desktop/Projet_gap/modele/include/studio.hpp
-F 21 18 0 0 0 C:/Users/Francis ZOBO/Desktop/Projet_gap/ecran/journal/26Q120.md
+F 25 24 0 0 0 C:/Users/Francis ZOBO/Desktop/Projet_gap/ecran/journal/26Q120.md
 F 8 0 0 1 0 C:/Users/Francis ZOBO/Desktop/Projet_gap/ecran/ecran.jenga
 F 9 2 0 1 0 C:/Users/Francis ZOBO/Desktop/Projet_gap/modele/src/chambre.cpp
 F 5 0 0 0 0 C:/Users/Francis ZOBO/Desktop/Projet_gap/modele/include/chambre_simple.hpp
 F 5 1 0 1 0 C:/Users/Francis ZOBO/Desktop/Projet_gap/modele/src/chambre_simpe.cpp
 F 5 1 0 1 0 C:/Users/Francis ZOBO/Desktop/Projet_gap/modele/src/studio.cpp
-F 11 14 0 1 0 C:/Users/Francis ZOBO/Desktop/Projet_gap/modele/src/gestion.cpp
+F 28 24 0 1 0 C:/Users/Francis ZOBO/Desktop/Projet_gap/modele/src/gestion.cpp
 F 7 2 0 1 0 C:/Users/Francis ZOBO/Desktop/Projet_gap/ecran/src/main.cpp
 F 0 0 0 0 0 C:/Users/Francis ZOBO/Desktop/Projet_gap/tests/tests.jenga
 F 3 15 0 1 0 C:/Users/Francis ZOBO/Desktop/Projet_gap/ecran/include/interface.hpp
